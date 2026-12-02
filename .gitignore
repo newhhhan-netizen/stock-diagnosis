@@ -1,0 +1,13 @@
+# 가상환경(각 컴퓨터·서버에서 requirements.txt로 새로 설치)
+.venv/
+__pycache__/
+
+# 실행 중에 생기는 데이터(올리지 않음)
+data/cache/
+data/logs/
+*.tmp
+
+# 비밀 정보·개인 설정
+.streamlit/secrets.toml
+.claude/settings.local.json
+.env

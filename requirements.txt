@@ -1,0 +1,6 @@
+# Python 3.13에서 검증한 버전. 올릴 때는 앱을 한 번 실행해 확인한 뒤 함께 바꾸세요.
+streamlit==1.67.0
+pandas==2.3.3
+numpy==2.5.5
+requests==2.34.2
+finance-datareader==0.9.202
